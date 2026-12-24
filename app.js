@@ -1,6 +1,6 @@
 const get = selector => document.querySelector(selector);
 const notice = get('#notice');
-const details = ['Priyanshu Agarwal', 'Founder & CEO, Dhira International Pvt. Ltd.', 'priyanshu@dhiraint.com', 'dhira.international@gmail.com'].join('\n');
+const details = ['Priyanshu Agarwal', 'Founder & CEO, Dhira International Pvt. Ltd.', 'priyanshu@dhiraint.com', 'Contact@dhiraint.com'].join('\n');
 let timer;
 function message(text) {
   (get('dialog[open]') || document.body).append(notice);
